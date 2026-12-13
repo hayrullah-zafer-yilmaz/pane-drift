@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pane-drift - floating panels for any web page</title>
+    <meta name="description" content="Drag, resize, minimize, maximize and stack floating panels. Zero dependencies, with Vue, React and Web Component adapters." />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./demo.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="https://github.com/hayrullah-zafer-yilmaz/pane-drift">pane-drift</a>
+      <nav class="actions">
+        <button data-action="welcome">Welcome</button>
+        <button data-action="notes">Notes</button>
+        <button data-action="inspector">Inspector</button>
+        <button data-action="palette">Palette</button>
+        <button data-action="cascade">Cascade x5</button>
+        <button data-action="guarded">Unsaved changes</button>
+        <button data-action="theme" aria-pressed="false">Dark</button>
+        <button data-action="close-all" class="danger">Close all</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Floating panels for any web page</h1>
+        <p>Drag them by the header, resize from any edge, double-click to maximize, minimize them to the bottom row. Arrow keys move a focused header, Shift + arrows resize it.</p>
+        <pre class="install"><code>npm install pane-drift</code></pre>
+      </section>
+
+      <section class="stage-wrap">
+        <div class="stage-head">
+          <h2>Inside a container</h2>
+          <button data-action="contained">Add panel here</button>
+        </div>
+        <div class="stage" id="stage"></div>
+      </section>
+
+      <section class="element-wrap">
+        <h2>As an HTML element</h2>
+        <pre><code>&lt;pane-drift title="Hello" position="bottom-right" width="300"&gt;
+  &lt;p&gt;Plain HTML, no build step.&lt;/p&gt;
+&lt;/pane-drift&gt;</code></pre>
+        <button data-action="element">Add &lt;pane-drift&gt;</button>
+      </section>
+    </main>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
